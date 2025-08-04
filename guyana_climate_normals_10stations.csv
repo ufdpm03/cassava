@@ -1,0 +1,121 @@
+station,month,temp_C,humidity_percent,rainfall_mm
+Georgetown,Jan,26.3,82,80
+Georgetown,Feb,26.4,83,120
+Georgetown,Mar,26.5,84,160
+Georgetown,Apr,26.6,85,200
+Georgetown,May,26.3,82,240
+Georgetown,Jun,26.4,83,280
+Georgetown,Jul,26.5,84,80
+Georgetown,Aug,26.6,85,120
+Georgetown,Sep,26.3,82,160
+Georgetown,Oct,26.4,83,200
+Georgetown,Nov,26.5,84,240
+Georgetown,Dec,26.6,85,280
+New Amsterdam,Jan,26.3,82,80
+New Amsterdam,Feb,26.4,83,120
+New Amsterdam,Mar,26.5,84,160
+New Amsterdam,Apr,26.6,85,200
+New Amsterdam,May,26.3,82,240
+New Amsterdam,Jun,26.4,83,280
+New Amsterdam,Jul,26.5,84,80
+New Amsterdam,Aug,26.6,85,120
+New Amsterdam,Sep,26.3,82,160
+New Amsterdam,Oct,26.4,83,200
+New Amsterdam,Nov,26.5,84,240
+New Amsterdam,Dec,26.6,85,280
+Skeldon,Jan,26.3,82,80
+Skeldon,Feb,26.4,83,120
+Skeldon,Mar,26.5,84,160
+Skeldon,Apr,26.6,85,200
+Skeldon,May,26.3,82,240
+Skeldon,Jun,26.4,83,280
+Skeldon,Jul,26.5,84,80
+Skeldon,Aug,26.6,85,120
+Skeldon,Sep,26.3,82,160
+Skeldon,Oct,26.4,83,200
+Skeldon,Nov,26.5,84,240
+Skeldon,Dec,26.6,85,280
+Mahaica,Jan,26.3,82,80
+Mahaica,Feb,26.4,83,120
+Mahaica,Mar,26.5,84,160
+Mahaica,Apr,26.6,85,200
+Mahaica,May,26.3,82,240
+Mahaica,Jun,26.4,83,280
+Mahaica,Jul,26.5,84,80
+Mahaica,Aug,26.6,85,120
+Mahaica,Sep,26.3,82,160
+Mahaica,Oct,26.4,83,200
+Mahaica,Nov,26.5,84,240
+Mahaica,Dec,26.6,85,280
+Parika,Jan,26.3,82,80
+Parika,Feb,26.4,83,120
+Parika,Mar,26.5,84,160
+Parika,Apr,26.6,85,200
+Parika,May,26.3,82,240
+Parika,Jun,26.4,83,280
+Parika,Jul,26.5,84,80
+Parika,Aug,26.6,85,120
+Parika,Sep,26.3,82,160
+Parika,Oct,26.4,83,200
+Parika,Nov,26.5,84,240
+Parika,Dec,26.6,85,280
+Lethem,Jan,27.0,75,60
+Lethem,Feb,27.2,76,90
+Lethem,Mar,27.4,77,120
+Lethem,Apr,27.6,78,150
+Lethem,May,27.0,75,180
+Lethem,Jun,27.2,76,210
+Lethem,Jul,27.4,77,60
+Lethem,Aug,27.6,78,90
+Lethem,Sep,27.0,75,120
+Lethem,Oct,27.2,76,150
+Lethem,Nov,27.4,77,180
+Lethem,Dec,27.6,78,210
+Bartica,Jan,27.0,75,60
+Bartica,Feb,27.2,76,90
+Bartica,Mar,27.4,77,120
+Bartica,Apr,27.6,78,150
+Bartica,May,27.0,75,180
+Bartica,Jun,27.2,76,210
+Bartica,Jul,27.4,77,60
+Bartica,Aug,27.6,78,90
+Bartica,Sep,27.0,75,120
+Bartica,Oct,27.2,76,150
+Bartica,Nov,27.4,77,180
+Bartica,Dec,27.6,78,210
+Anna Regina,Jan,26.3,82,80
+Anna Regina,Feb,26.4,83,120
+Anna Regina,Mar,26.5,84,160
+Anna Regina,Apr,26.6,85,200
+Anna Regina,May,26.3,82,240
+Anna Regina,Jun,26.4,83,280
+Anna Regina,Jul,26.5,84,80
+Anna Regina,Aug,26.6,85,120
+Anna Regina,Sep,26.3,82,160
+Anna Regina,Oct,26.4,83,200
+Anna Regina,Nov,26.5,84,240
+Anna Regina,Dec,26.6,85,280
+Corriverton,Jan,26.3,82,80
+Corriverton,Feb,26.4,83,120
+Corriverton,Mar,26.5,84,160
+Corriverton,Apr,26.6,85,200
+Corriverton,May,26.3,82,240
+Corriverton,Jun,26.4,83,280
+Corriverton,Jul,26.5,84,80
+Corriverton,Aug,26.6,85,120
+Corriverton,Sep,26.3,82,160
+Corriverton,Oct,26.4,83,200
+Corriverton,Nov,26.5,84,240
+Corriverton,Dec,26.6,85,280
+Linden,Jan,27.0,75,60
+Linden,Feb,27.2,76,90
+Linden,Mar,27.4,77,120
+Linden,Apr,27.6,78,150
+Linden,May,27.0,75,180
+Linden,Jun,27.2,76,210
+Linden,Jul,27.4,77,60
+Linden,Aug,27.6,78,90
+Linden,Sep,27.0,75,120
+Linden,Oct,27.2,76,150
+Linden,Nov,27.4,77,180
+Linden,Dec,27.6,78,210
